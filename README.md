@@ -11,11 +11,12 @@ This study verified every case from 2016 through 2025 against court records, pol
 ## Principal findings
 
 - **164 drivers killed**: 163 homicides plus 1 police-involved death. 118 homicides solved or charged; 35 unsolved.
-- **157 counted suspects; 129 with a coded race.** 101 of the 129 are Black (78.3%), 5.8 times the Black share of the US population.
+- **155 counted suspects; 128 with a coded race.** 100 of the 128 are Black (78.1%), 5.7 times the Black share of the US population.
 - **Data files:** `gclear_suspects.csv` and `gclear_victims.csv`, one row per person, with race source and source tier.
 - **Independent audit (Nov 2026):** three out-of-scope victims moved to possible cases, two co-defendants counted separately, three unsupported race calls recoded as undetermined, one platform corrected, p-values replaced with confidence intervals.
 - **Follow-up review (Nov 2026):** source URLs added to both CSVs, metro counts and minors denominator corrected, suspect cards now say charged/convicted rather than "killed", confidence-interval caveat added. The two legacy race codes (Powell, Phillips) were confirmed Black in Indiana and Michigan prison records. Open: no independent second coder.
-- **The passenger is the leading threat.** In 59 of 112 cases with a documented relationship, the killer was the passenger the app sent.
+- **December 2026 update:** two people found not guilty by reason of insanity and one entry for unidentified people removed, one juvenile added, one race coded, suspect ages recomputed.
+- **The passenger is the leading threat.** In 59 of 110 cases with a documented relationship, the killer was the passenger the app sent.
 - **One in five suspects was a minor.** The average suspect was 25; the average victim was 42.
 - **Half the killings crossed racial lines**, against roughly 20% in national homicide.
 
