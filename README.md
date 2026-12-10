@@ -4,14 +4,14 @@
 
 ### 🔗 [dont-shoot-the-data.github.io/GCLEAR](https://dont-shoot-the-data.github.io/GCLEAR/)
 
-Five organizations have published counts of app-based rideshare and delivery drivers killed on the job: Uber, Lyft, Gig Workers Rising, The Markup and the U.S. Government Accountability Office (GAO). None of them named a single suspect.
+Four organizations have published counts of app-based rideshare and delivery drivers killed on the job: Uber, Lyft, Gig Workers Rising, The Markup and the U.S. Government Accountability Office (GAO). None of them named a single suspect.
 
 This study verified every case from 2016 through 2025 against court records, police statements and news coverage, and identified the people charged.
 
 ## Principal findings
 
 - **164 drivers killed**: 163 homicides plus 1 police-involved death. 116 homicides solved or charged; 35 unsolved.
-- **153 counted suspects; 125 with a coded race.** 98 of the 125 are Black (78.4%), 5.8 times the Black share of the US population.
+- **153 counted suspects; 128 with a coded race.** 101 of the 128 are Black (78.9%), 5.8 times the Black share of the US population.
 - **Data files:** `gclear_suspects.csv` and `gclear_victims.csv`, one row per person, with race source and source tier.
 - **Independent audit (Nov 2026):** three out-of-scope victims moved to possible cases, two co-defendants counted separately, three unsupported race calls recoded as undetermined, one platform corrected, p-values replaced with confidence intervals.
 - **Follow-up review (Nov 2026):** source URLs added to both CSVs, metro counts and minors denominator corrected, suspect cards now say charged/convicted rather than "killed", confidence-interval caveat added. The two legacy race codes (Powell, Phillips) were confirmed Black in Indiana and Michigan prison records. Open: no independent second coder.
