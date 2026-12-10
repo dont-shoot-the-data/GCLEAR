@@ -4,18 +4,19 @@
 
 ### 🔗 [dont-shoot-the-data.github.io/GCLEAR](https://dont-shoot-the-data.github.io/GCLEAR/)
 
-Four organizations have published counts of app-based rideshare and delivery drivers killed on the job: Uber, Lyft, Gig Workers Rising, The Markup and the U.S. Government Accountability Office (GAO). None of them named a single suspect.
+Four organizations have published counts of app-based rideshare and delivery drivers killed on the job: Uber, Lyft, Gig Workers Rising and The Markup. None of them named a single suspect.
 
 This study verified every case from 2016 through 2025 against court records, police statements and news coverage, and identified the people charged.
 
 ## Principal findings
 
 - **164 drivers killed**: 163 homicides plus 1 police-involved death. 116 homicides solved or charged; 35 unsolved.
-- **153 counted suspects; 128 with a coded race.** 101 of the 128 are Black (78.9%), 5.8 times the Black share of the US population.
+- **155 counted suspects; 130 with a coded race.** 102 of the 130 are Black (78.5%), 5.8 times the Black share of the US population.
 - **Data files:** `gclear_suspects.csv` and `gclear_victims.csv`, one row per person, with race source and source tier.
 - **Independent audit (Nov 2026):** three out-of-scope victims moved to possible cases, two co-defendants counted separately, three unsupported race calls recoded as undetermined, one platform corrected, p-values replaced with confidence intervals.
 - **Follow-up review (Nov 2026):** source URLs added to both CSVs, metro counts and minors denominator corrected, suspect cards now say charged/convicted rather than "killed", confidence-interval caveat added. The two legacy race codes (Powell, Phillips) were confirmed Black in Indiana and Michigan prison records. Open: no independent second coder.
 - **December 2026 update:** two people found not guilty by reason of insanity and one entry for unidentified people removed, one juvenile added, one race coded, suspect ages recomputed.
+- **December 10, 2026:** the two people found not guilty by reason of insanity (Aaron Christopher Kelly and Brandon Jacobs) are counted again. An insanity verdict means the court found the person did the killing but was not legally responsible.
 - **December 8, 2026 audit:** every chart rebuilt from the data files; people whose murder charges were dropped are no longer counted; people charged with or convicted of the killing who had been missed were added. The court outcome of every suspect still listed as charged was searched; eight are now listed as convicted, two are no longer counted and one was added.
 - **The passenger is the leading threat.** In 57 of 110 cases with a documented relationship, the killer was the passenger the app sent.
 - **One in five suspects was a minor.** The average suspect was 24; the average victim was 42.
