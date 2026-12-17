@@ -4,7 +4,7 @@
 
 ### 🔗 [dont-shoot-the-data.github.io/GCLEAR](https://dont-shoot-the-data.github.io/GCLEAR/)
 
-Four organizations have published counts of app-based rideshare and delivery drivers killed on the job: Uber, Lyft, Gig Workers Rising and The Markup. None of them named a single suspect.
+Four organizations have published counts of app-based rideshare and delivery drivers killed on the job: Uber, Lyft, Gig Workers Rising and The Markup. None of them reported the race of a single suspect, and none kept suspects as data. (Gig Workers Rising's 2022 report names the two people charged in one killing, in a footnote.)
 
 This study verified every case from 2016 through 2025 against court records, police statements and news coverage, and identified the people charged.
 
